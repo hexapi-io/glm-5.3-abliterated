@@ -43,3 +43,7 @@ The term *AI jailbreak* (or *LLM jailbreak*) describes a prompt-based attempt to
 Follow the [HEX setup guide for OpenCode Desktop](https://github.com/hexapi-io/hex-opencode-setup), then select GLM 5.3 Abliterated in the model picker. In your own API client, use the exact ID `glm-5.3-abliterated`. The [GLM section of the catalog](https://github.com/hexapi-io/hex-model-catalog/blob/main/MODEL-INDEX.md#glm) lists the separate IDs for Flash and Uncensored variants.
 
 [Pricing](https://hexapi.io/pricing) · [API reference](https://hexapi.io/docs) · [Service status](https://hexapi.io/status) · [OpenCode Desktop](https://hexapi.io/setup/opencode)
+
+---
+
+[Model details](https://github.com/hexapi-io/hex-model-catalog/blob/main/models/glm-5.3-abliterated.md) · [Compare models](https://hexapi.io/models) · [Live pricing](https://hexapi.io/pricing)
